@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# large trained checkpoints are git-ignored (regenerable via src/train.py)
+runs/
